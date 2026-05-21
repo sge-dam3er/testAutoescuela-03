@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Repaso examen Odoo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Repaso examen</p>
+        <h1>Preguntas tipo test de Odoo</h1>
+        <p class="subtitle">Practica las 136 preguntas o simula un examen de 30 preguntas aleatorias.</p>
+      </div>
+
+      <div class="score-card">
+        <span id="progressText">Pregunta 1 / 1</span>
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+        <strong id="scoreText">0 aciertos</strong>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="studyModeBtn" class="active">Repaso</button>
+      <button id="examModeBtn">Modo examen</button>
+    </section>
+
+    <section class="quiz-card">
+      <div class="quiz-top">
+        <span id="modeBadge">Repaso</span>
+        <span id="questionCounter">Pregunta 1</span>
+      </div>
+
+      <h2 id="questionText">Cargando pregunta...</h2>
+
+      <div id="answers" class="answers"></div>
+
+      <div id="feedback" class="feedback hidden"></div>
+
+      <div class="actions">
+        <button id="prevBtn" class="secondary">Anterior</button>
+        <button id="checkBtn">Comprobar</button>
+        <button id="nextBtn">Siguiente</button>
+      </div>
+    </section>
+
+    <section class="summary hidden" id="summary">
+      <div id="summaryContent"></div>
+      <button id="reviewWrongBtn">Repasar falladas</button>
+    </section>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
